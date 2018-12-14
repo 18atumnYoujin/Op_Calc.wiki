@@ -8,7 +8,7 @@ At this time, the parentheses are erased from the stack.
 
 
 
-## Implement Phase 2 
+## Step 2 Implementation 
 ### // Calculate a decimal number
 -> When the decimal point comes in, add the decimal point value to the variable that stores the value.
 Change stack type from int to double to compute prime numbers
@@ -22,7 +22,7 @@ The data type is double in decimal computation, so the rest of the computation i
 Fixed by int conversion
 
 
-## Three-step implementation
+## Step 3 Implementation 
 ### // Change structure
 Check if parentheses are preceded by a number without an operator or if there is a '-' that represents a negative number
 It was difficult to distinguish multiplication omission in the steps of replacing and calculating the postfix notation that was implemented.
@@ -35,7 +35,7 @@ No data coming in
 If the size of the array is exceeded
 
 
-## Four levels of implementation
+## Step 4 Implementation 
 ### // Calculate squared
 Squares are difficult to prioritize
 Square from the back
