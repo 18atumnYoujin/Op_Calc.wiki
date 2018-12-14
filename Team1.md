@@ -1,3 +1,7 @@
+## 0) Team Member
+B589010 김유진
+B589015 김태욱
+
 ## 1) Project title and short description 
 <Using fork calc and stack calc>
 we used fork to create a stack calculator and a calculator that can do simple arithmetic, differentiation, and integration.
@@ -7,8 +11,7 @@ we used fork to create a stack calculator and a calculator that can do simple ar
 number of forks : 2.
 
 ## 3) Project difficulty: number of source code lines and what the original project does 
-original Line : 45
-Modified Line : 598
+original Line : 45<br>Modified Line : 598
 
 ## 4) Your contribution and plan 
 
