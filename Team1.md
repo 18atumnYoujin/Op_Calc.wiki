@@ -7,7 +7,8 @@ we used fork to create a stack calculator and a calculator that can do simple ar
 number of forks : 2.
 
 ## 3) Project difficulty: number of source code lines and what the original project does 
-Line : 45
+original Line : 45
+Modified Line : 598
 
 ## 4) Your contribution and plan 
 
